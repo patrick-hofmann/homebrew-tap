@@ -1,26 +1,26 @@
 class O365Cli < Formula
   desc "CLI tool for Microsoft 365 mail and calendar access via OAuth2"
   homepage "https://github.com/patrick-hofmann/o365-cli"
-  version "2.2.0"
+  version "2.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/patrick-hofmann/o365-cli/releases/download/v2.2.0/o365-cli-darwin-arm64"
-      sha256 "652c5650ae497c52e299c1a9c4fa32b4a2635901b40061c143f18f607e8725f3"
+      url "https://github.com/patrick-hofmann/o365-cli/releases/download/v2.2.2/o365-cli-darwin-arm64"
+      sha256 "6f2bd2a623463d3ab5e6358f79be392b82394b1e17f073c04eff57c807bd42de"
     else
-      url "https://github.com/patrick-hofmann/o365-cli/releases/download/v2.2.0/o365-cli-darwin-amd64"
-      sha256 "d97a9585dcaf38d40030699a16df621e43f7f6bfdf55f95a06c48bf8d959f21e"
+      url "https://github.com/patrick-hofmann/o365-cli/releases/download/v2.2.2/o365-cli-darwin-amd64"
+      sha256 "2e8455bb18e9d3c08056c4a0ab509044a107856436bb1dde48519084b1d7de43"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/patrick-hofmann/o365-cli/releases/download/v2.2.0/o365-cli-linux-arm64"
-      sha256 "54e973b86b22d0665dffe1a739958613389006a4e136003e5cfdb74910fec580"
+      url "https://github.com/patrick-hofmann/o365-cli/releases/download/v2.2.2/o365-cli-linux-arm64"
+      sha256 "bdf3c2b12ac9f07063be465d9732760999055a61d61c3d7be30e4bed303df449"
     else
-      url "https://github.com/patrick-hofmann/o365-cli/releases/download/v2.2.0/o365-cli-linux-amd64"
-      sha256 "b3983452c822f225760f2b00b41aea7c56e6f88722f32254db5bb9eed58e8a03"
+      url "https://github.com/patrick-hofmann/o365-cli/releases/download/v2.2.2/o365-cli-linux-amd64"
+      sha256 "3b61ec61e16489a764f105570c205717ddc714e7407024a077667c0a1d3281cc"
     end
   end
 
@@ -30,6 +30,6 @@ class O365Cli < Formula
   end
 
   test do
-    assert_match "o365-cli v2.2.0", shell_output("#{bin}/o365-cli version")
+    assert_match "o365-cli v2.2.2", shell_output("#{bin}/o365-cli version")
   end
 end
